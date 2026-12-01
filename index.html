@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#001f9e"><meta name="description" content="DON'T GET CAUGHT — Operating Systems Lab experiments and source programs.">
+  <title>DON'T GET CAUGHT | OS Lab</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Don't Get Caught home"><span class="brand-mark">TC</span><span>DON'T GET CAUGHT</span></a>
+    <div class="top-meta"><span class="led"></span> TURBO C++ / OS LAB ARCHIVE <span class="version">V1.0</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle experiment menu">☰</button>
+  </header>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-heading">DIRECTORY <span>10 ITEMS</span></div>
+      <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Find an experiment…" autocomplete="off"></label>
+      <nav id="experimentNav" class="experiment-nav" aria-label="Experiments"></nav>
+      <div class="sidebar-foot"><span class="status-dot"></span> ALL FILES LOADED<br><small>LOCAL STUDY ARCHIVE</small></div>
+    </aside>
+    <main class="main" id="main">
+      <section id="home" class="hero">
+        <div class="hero-kicker"><span class="led"></span> OPERATING SYSTEMS LABORATORY</div>
+        <h1>DON'T GET <em>CAUGHT</em><span class="cursor">_</span></h1>
+        <p class="hero-sub">THE EXPERIMENT ARCHIVE<span> / </span> SOURCE PROGRAMS &amp; LAB RECORDS</p>
+        <div class="hero-rule"></div>
+        <div class="stats"><div><strong>10</strong><span>EXPERIMENTS</span></div><div><strong id="programCount">—</strong><span>PROGRAMS</span></div><div><strong>01</strong><span>ARCHIVE</span></div></div>
+        <p class="hero-note">SELECT AN EXPERIMENT FROM THE DIRECTORY TO VIEW ITS CONTENT AND COPY THE PROGRAMS.</p>
+      </section>
+      <section id="content" class="content-area" aria-live="polite">
+        <div class="welcome-panel"><div class="panel-title">&gt; SYSTEM READY</div><p>Choose an experiment from the left directory.</p><p class="muted">The material is transcribed from the 10 documents you uploaded. Original wording and program text are retained as supplied.</p></div>
+      </section>
+      <footer class="footer"><span>DON'T GET CAUGHT</span><span>BLUE SCREEN / KNOWLEDGE MODE</span></footer>
+    </main>
+  </div>
+  <script src="content.js"></script><script src="script.js"></script>
+</body></html>
